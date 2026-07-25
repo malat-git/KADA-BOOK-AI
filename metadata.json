@@ -1,0 +1,6 @@
+{
+  "name": "Kada-Book AI",
+  "description": "Voice-driven localized billing and credit ledger book engine for Indian Kirana store vendors, parsing vernacular voice/text into structured JSON transactions.",
+  "requestFramePermissions": ["microphone"],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
